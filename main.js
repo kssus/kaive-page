@@ -44,14 +44,31 @@ function initSectionNavigation() {
 }
 
 function initPerspective() {
-  const images = document.querySelectorAll('.fade__img');
-  let current = 0;
+  const home = document.querySelector('#home');
+  const template = home.querySelector('#home-slides');
+  let active = home.querySelector('.fade__img');
+  const images = [active, ...Array.from(template.content.children, image => image.cloneNode(true))];
+  let nextIndex = 1;
 
-  setInterval(() => {
-    images[current].classList.remove('active');
-    current = (current + 1) % images.length;
-    images[current].classList.add('active');
-  }, 5000);
+  async function showNext() {
+    const next = images[nextIndex];
+    nextIndex = (nextIndex + 1) % images.length;
+    if (!next.isConnected) home.insertBefore(next, template);
+
+    try {
+      await next.decode();
+      active.classList.remove('active');
+      active.setAttribute('aria-hidden', 'true');
+      next.classList.add('active');
+      next.removeAttribute('aria-hidden');
+      active = next;
+    } catch {
+      // Keep the visible slide if the next image fails to load.
+    }
+    setTimeout(showNext, 5000);
+  }
+
+  setTimeout(showNext, 5000);
 }
 
 function initCarousel(carousel) {
@@ -269,6 +286,7 @@ function initLocationMapPreview() {
   map.querySelector('.location-shell__enlarge').addEventListener('click', () => openImagePreview(image));
 }
 
+document.getElementById('visit-offer').showModal();
 initSectionNavigation();
 initPerspective();
 initCarousel(document.querySelector('#Feature'));

@@ -9,17 +9,17 @@
   <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
   <script src="https://kit.fontawesome.com/be050517f7.js" crossorigin="anonymous"></script>
   <script src="main.js" defer></script>
-  <title>계양신도시 카이브 유보라 | 입지·평면도·분양문의</title>
-  <meta name="description" content="계양신도시 카이브 유보라의 입지 지도, 84·92·93㎡ 세대 평면도, 3·4블록 단지 배치도와 상업시설 정보를 확인하세요.">
+  <title>계양신도시 카이브 유보라 | 아파트 입지·평면도</title>
+  <meta name="description" content="계양신도시 카이브 유보라 아파트의 입지와 교통, 84·92·93㎡ 평면도, 3·4블록 단지 배치도와 분양 문의를 확인하세요.">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="계양신도시 카이브 유보라 | 입지·평면도·분양문의">
-  <meta property="og:description" content="계양신도시 카이브 유보라의 입지 지도, 84·92·93㎡ 세대 평면도, 3·4블록 단지 배치도와 상업시설 정보를 확인하세요.">
+  <meta property="og:title" content="계양신도시 카이브 유보라 | 아파트 입지·평면도">
+  <meta property="og:description" content="계양신도시 카이브 유보라 아파트의 입지와 교통, 84·92·93㎡ 평면도, 3·4블록 단지 배치도와 분양 문의를 확인하세요.">
 </head>
 <body>
   <header id="navbar">
     <a class="navbar__logo" href="#home" aria-label="홈">
-      <img src="img/logo-w.png" alt="" width="110" height="35">
-      <span class="navbar__title">상업시설</span>
+      <img src="img/logo-w.png" alt="반도건설 로고" width="110" height="35">
+      <span class="navbar__title">카이브 유보라</span>
     </a>
     <button type="button" class="navbar__toggle" aria-label="섹션 메뉴" aria-expanded="false" aria-controls="section-menu">
       <span aria-hidden="true"></span>
@@ -37,11 +37,21 @@
 
   <main>
     <section id="home" tabindex="-1">
-      <img src="img/kaive-overview-1.png" width="1920" height="1048" class="fade__img active" fetchpriority="high"
+      <img src="img/kaive-overview-1-1920.jpg" srcset="img/kaive-overview-1-960.jpg 960w, img/kaive-overview-1-1920.jpg 1920w"
+        sizes="100vw" width="1920" height="1048" class="fade__img active" fetchpriority="high"
         alt="계양신도시 카이브 유보라 주동과 도로변 저층 상업시설 투시도">
-      <img src="img/kaive-overview-2.png" width="1920" height="1050" class="fade__img" fetchpriority="low" decoding="async"
-        alt="상업시설 전면 광장과 아파트 단지 전경을 보여 주는 투시도">
-      <h1 class="perspecDesc">계양신도시 카이브 유보라<br><span>아파트 &amp; 상업시설 선착순 분양</span></h1>
+      <template id="home-slides">
+        <img src="img/kaive-overview-2-1920.jpg" srcset="img/kaive-overview-2-960.jpg 960w, img/kaive-overview-2-1920.jpg 1920w"
+          sizes="100vw" width="1920" height="1050" class="fade__img" fetchpriority="low" decoding="async"
+          alt="상업시설 전면 광장과 아파트 단지 전경을 보여 주는 투시도" aria-hidden="true">
+        <img src="img/kaive-location-1920.jpg" srcset="img/kaive-location-960.jpg 960w, img/kaive-location-1920.jpg 1920w"
+          sizes="100vw" width="1920" height="1050" class="fade__img" fetchpriority="low" decoding="async"
+          alt="계양신도시의 주거지역과 계양AX파크 및 지원시설을 보여 주는 조감도" aria-hidden="true">
+      </template>
+      <div class="home__copy">
+        <h1><span>계양신도시</span> 카이브 유보라</h1>
+        <p>이동은 편리하게, 일상은 여유롭게</p>
+      </div>
     </section>
 
     <section id="location" class="location-shell" aria-labelledby="location-title" tabindex="-1">
@@ -49,7 +59,7 @@
         <div class="location-shell__overview">
           <header class="location-shell__intro">
             <h2 id="location-title">계양신도시<br>카이브 유보라</h2>
-            <p class="location-shell__summary">인천 1호선 박촌역에서 공항철도로 환승해 서울로 이동할 수 있습니다. 단지 주변에는 선형공원과 교육시설 조성이 계획되어 있습니다.</p>
+            <p class="location-shell__summary">인천 1호선 박촌역에서 두 정거장 뒤인 계양역에서 공항철도로 환승할 수 있습니다. 계양역에서 김포공항역까지는 한 정거장입니다.</p>
             <dl class="location-shell__transit" aria-label="박촌역 출발 기준 환승 경로">
               <div>
                 <dt>김포공항역</dt>
@@ -76,15 +86,15 @@
         <ul class="location-shell__highlights" aria-label="입지 특장점">
           <li>
             <h3>박촌역과 광역 교통망</h3>
-            <p>인천 1호선을 이용할 수 있으며 대장홍대선 연장이 추진 중입니다.</p>
+            <p>대장홍대선의 공항철도 계양역까지 연장이 추진 중입니다.</p>
           </li>
           <li>
             <h3>계양신도시 생활권</h3>
-            <p>단지 주변으로 주거와 교육, 녹지를 연결하는 생활권이 조성될 예정입니다.</p>
+            <p>신도시의 장점을 살린 주거와 교육, 녹지를 연결하는 편리한 인프라 생활권이 조성될 예정입니다.</p>
           </li>
           <li>
             <h3>계양벼리 선형공원</h3>
-            <p>신도시를 따라 이어지는 선형공원과 보행 중심 녹지축이 계획되어 있습니다.</p>
+            <p>계양신도시에는 산책과 트레킹을 즐길 수 있는 보행 중심의 선형공원이 조성될 예정입니다.</p>
           </li>
           <li>
             <h3>유치원·초등학교·중학교</h3>
@@ -92,7 +102,7 @@
           </li>
           <li>
             <h3>계양AX파크</h3>
-            <p>계양신도시에 AI 관련 기업과 연구시설이 들어서는 첨단산업 거점이 추진되고 있습니다.</p>
+            <p>계양신도시에 AI 관련 기업과 연구시설이 들어서는 첨단산업이 추진되고 있는 직주근접형 생활권입니다.</p>
           </li>
           <li>
             <h3>단지 내 상업시설</h3>
@@ -107,7 +117,7 @@
       <div class="carousel__track">
         <article class="carousel__slide is-active">
           <div class="carousel__visual">
-            <img src="img/feature-1.jpg" alt="" loading="lazy">
+            <img src="img/feature-1.jpg" alt="승강장에 정차한 지하철 열차" loading="lazy">
           </div>
           <div class="carousel__content">
             <div class="carousel__label">
@@ -121,7 +131,7 @@
         </article>
         <article class="carousel__slide">
           <div class="carousel__visual">
-            <img src="img/feature-2.jpg" alt="" loading="lazy">
+            <img src="img/feature-2.jpg" alt="잔디밭과 나무 사이로 이어지는 보행로" loading="lazy">
           </div>
           <div class="carousel__content">
             <div class="carousel__label">
@@ -130,12 +140,12 @@
             </div>
             <p class="carousel__lead">자연 친화적인 쾌적한 3기 신도시</p>
             <h2 class="carousel__headline"><span>신개념 선형 녹지축에 조성된</span><span>계양벼리 선형공원</span></h2>
-            <p class="carousel__desc">여의도 공원의 약 4배에 달하는 사람 중심으로 보행 특화된 계양벼리 선형공원.</p>
+            <p class="carousel__desc">여의도 공원의 약 4배에 달하는 사람 중심으로 보행 특화된 계양벼리 선형공원의 트레킹 코스.</p>
           </div>
         </article>
         <article class="carousel__slide">
           <div class="carousel__visual">
-            <img src="img/feature-3.jpg" alt="" loading="lazy">
+            <img src="img/feature-3.jpg" alt="업무시설과 보행로가 나란히 놓인 거리 이미지" loading="lazy">
           </div>
           <div class="carousel__content">
             <div class="carousel__label">
@@ -144,12 +154,12 @@
             </div>
             <p class="carousel__lead">약 335만㎡ 첨단 분야 자족도시</p>
             <h2 class="carousel__headline"><span>계양AX파크</span><span>대장 도시첨단산업단지</span></h2>
-            <p class="carousel__desc">판교 4배인 75.7만㎡의 AI 전환 분야 계양AX파크, 56만㎡의 대기업 중심의 첨단 R&D, 제조를 포함하는 부천 도시첨단산업단지</p>
+            <p class="carousel__desc">판교 4배인 75.7만㎡의 AI 전환 분야 계양AX파크, 56만㎡의 대기업 중심의 부천 도시첨단산업단지 보다 규모 큰 75.7만㎡의 친환경 산업단지</p>
           </div>
         </article>
         <article class="carousel__slide">
           <div class="carousel__visual">
-            <img src="img/feature-4.jpg" alt="" loading="lazy">
+            <img src="img/feature-4.jpg" alt="녹지와 업무·주거시설이 함께 보이는 도시 조감 이미지" loading="lazy">
           </div>
           <div class="carousel__content">
             <div class="carousel__label">
@@ -181,26 +191,32 @@
       </div>
     </section>
 
-    <section id="unit" class="section" aria-label="세대 평면도" tabindex="-1">
-      <div class="unit__plan">
-        <div class="slide__wrap">
-          <img src="img/84a.png" alt="84A 평면도" class="slideItem">
-          <img src="img/84b.png" alt="84B 평면도" class="slideItem">
-          <img src="img/84c.png" alt="84C 평면도" class="slideItem">
-          <img src="img/84d.png" alt="84D 평면도" class="slideItem">
-          <img src="img/84e.png" alt="84E 평면도" class="slideItem">
-          <img src="img/92a.png" alt="92A 평면도" class="slideItem">
-          <img src="img/93a.png" alt="93A 평면도" class="slideItem">
-          <img src="img/93b.png" alt="93B 평면도" class="slideItem">
+    <section id="unit" aria-labelledby="unit-title" tabindex="-1">
+      <header class="section-intro">
+        <h2 id="unit-title">아파트 세대 평면도</h2>
+        <p>84㎡는 84A·84B·84C·84D·84E 등 5 타입이며, <br>그 외에는 92㎡A, 93㎡A·93㎡B 타입의 평면도로 구성되었습니다.</p>
+      </header>
+      <div class="unit__gallery section">
+        <div class="unit__plan">
+          <div class="slide__wrap">
+            <img src="img/84a.png" alt="84A 세대 평면도" class="slideItem" loading="lazy">
+            <img src="img/84b.png" alt="84B 세대 평면도" class="slideItem" loading="lazy">
+            <img src="img/84c.png" alt="84C 세대 평면도" class="slideItem" loading="lazy">
+            <img src="img/84d.png" alt="84D 세대 평면도" class="slideItem" loading="lazy">
+            <img src="img/84e.png" alt="84E 세대 평면도" class="slideItem" loading="lazy">
+            <img src="img/92a.png" alt="92A 세대 평면도" class="slideItem" loading="lazy">
+            <img src="img/93a.png" alt="93A 세대 평면도" class="slideItem" loading="lazy">
+            <img src="img/93b.png" alt="93B 세대 평면도" class="slideItem" loading="lazy">
+          </div>
         </div>
-      </div>
-      <div class="btn__container">
-        <button type="button" class="unit-btn preBtn" aria-label="이전 평면도">
-          <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
-        </button>
-        <button type="button" class="unit-btn nextBtn" aria-label="다음 평면도">
-          <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
-        </button>
+        <div class="btn__container">
+          <button type="button" class="unit-btn preBtn" aria-label="이전 평면도">
+            <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+          </button>
+          <button type="button" class="unit-btn nextBtn" aria-label="다음 평면도">
+            <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+          </button>
+        </div>
       </div>
     </section>
 
@@ -209,10 +225,10 @@
       <div class="slide-view section__container">
         <div class="slider-track" id="track">
           <div class="slide">
-            <img src="img/design_img01.jpg" alt="3블록 배치도">
+            <img src="img/design_img01.jpg" alt="3블록 단지 배치도" loading="lazy">
           </div>
           <div class="slide">
-            <img src="img/design_img02.jpg" alt="4블록 배치도">
+            <img src="img/design_img02.jpg" alt="4블록 단지 배치도" loading="lazy">
           </div>
         </div>
 
@@ -236,11 +252,15 @@
       </dialog>
     </section>
 
-    <section id="comercial" class="carousel" aria-label="상업시설 프리미엄" tabindex="-1">
+    <section id="comercial" class="carousel" aria-labelledby="commercial-title" tabindex="-1">
+      <header class="section-intro">
+        <h2 id="commercial-title">스트리트형 상업시설 ‘時間’ 동시 분양</h2>
+        <p>계양신도시 카이브 유보라에 반도건설의 상업시설 브랜드 몰 ‘시간’에서 <br>당신의 안정된 미래 수익을 만날 수 있습니다.
+      </header>
       <div class="carousel__track">
         <article class="carousel__slide is-active">
           <div class="carousel__visual">
-            <img src="img/premium-01.jpg" alt="" loading="lazy">
+            <img src="img/premium-01.jpg" alt="중앙 광장을 둘러싼 개방형 상업시설 이미지" loading="lazy">
           </div>
           <div class="carousel__content">
             <div class="carousel__label">
@@ -248,13 +268,13 @@
               <strong>01</strong>
             </div>
             <p class="carousel__lead">신도시 내 상업용지 비율이 단, 0.9%</p>
-            <h2 class="carousel__headline"><span>앵커테넌트 중심의 안정된 상권</span><span>공실 걱정 없는 상업시설</span></h2>
-            <p class="carousel__desc">계양신도시 내 극히 제한된 아파트 단지 중심의 희소성 높은 프리미엄 상업시설 배치로 안정된 상권입니다.</p>
+            <h3 class="carousel__headline"><span>단지 내 상업시설</span><span>주요 입점 시설을 중심으로 구성</span></h3>
+            <p class="carousel__desc">계양신도시 카이브 유보라 단지 내에 상업시설이 계획되어 있습니다. 입점 계획과 점포별 위치는 분양 상담에서 확인해 주세요.</p>
           </div>
         </article>
         <article class="carousel__slide">
           <div class="carousel__visual">
-            <img src="img/premium-02.jpg" alt="" loading="lazy">
+            <img src="img/premium-02.jpg" alt="수변 보행로를 따라 이어지는 상가 이미지" loading="lazy">
           </div>
           <div class="carousel__content">
             <div class="carousel__label">
@@ -262,7 +282,7 @@
               <strong>02</strong>
             </div>
             <p class="carousel__lead">약 5천여 세대 배후의 안정된 상권</p>
-            <h2 class="carousel__headline"><span>반도건설의 특화된</span><span>브랜드 몰 時間</span></h2>
+            <h3 class="carousel__headline"><span>반도건설의 특화된</span><span>브랜드 몰 時間</span></h3>
             <p class="carousel__desc">신도시 현장에서 검증된 반도건설의 브랜드 몰 MD와 운영 노하우를 그대로 계양에서 선보입니다.</p>
           </div>
         </article>
@@ -276,7 +296,7 @@
               <strong>03</strong>
             </div>
             <p class="carousel__lead">검증된 반도건설의 마스터리스 혜택</p>
-            <h2 class="carousel__headline"><span>반도건설 직영몰</span><span>마스터리스 임대 운영 관리 계획</span></h2>
+            <h3 class="carousel__headline"><span>반도건설 직영몰</span><span>마스터리스 임대 운영 관리 계획</span></h3>
             <p class="carousel__desc">분양과 함께 직영 운영을 통해 상권 활성화로 지속 가능한 상권 성장에 마스터리스가 함께합니다.</p>
           </div>
         </article>
@@ -290,7 +310,7 @@
               <strong>04</strong>
             </div>
             <p class="carousel__lead">계양신도시 계획인구 약 4.3만명과 계양AX파크 첨단 산업단지</p>
-            <h2 class="carousel__headline"><span>주거와 업무의 만남</span><span>직주 근접형 항아리 상권</span></h2>
+            <h3 class="carousel__headline"><span>주거와 업무의 만남</span><span>직주 근접형 항아리 상권</span></h3>
             <p class="carousel__desc">주거와 업무 수요가 함께하는 상권 입지의 강점을 가진 24시 항아리형 상권입니다.</p>
           </div>
         </article>
@@ -303,14 +323,14 @@
               <span>PREMIUM</span>
               <strong>05</strong>
             </div>
-            <p class="carousel__lead">안정적인 상가 수익 기대</p>
-            <h2 class="carousel__headline"><span>계약 시 임대 계약</span><span>확정수익 보장</span></h2>
-            <p class="carousel__desc">마스터리스에 의한 시행사와 임대 계약으로 확정된 투자 수익 구조로 안심 투자를 기대할 수 있습니다.</p>
+            <p class="carousel__lead">상가 분양 계약</p>
+            <h3 class="carousel__headline"><span>마스터리스</span><span>임대 계약 조건 확인</span></h3>
+            <p class="carousel__desc">마스터리스 적용 대상과 임대 기간, 임대료 지급 조건은 점포별 계약서를 확인해 주세요.</p>
           </div>
         </article>
         <article class="carousel__slide">
           <div class="carousel__visual">
-            <img src="img/premium-06.jpg" alt="" loading="lazy">
+            <img src="img/premium-06.jpg" alt="업무시설과 녹지, 아파트가 함께 보이는 조감 이미지" loading="lazy">
           </div>
           <div class="carousel__content">
             <div class="carousel__label">
@@ -318,7 +338,7 @@
               <strong>06</strong>
             </div>
             <p class="carousel__lead">판교 약 1.4배 규모의 AI관련 산업단지</p>
-            <h2 class="carousel__headline"><span>첨단산업단지 계양AX파크</span><span>소비성 높은 젊은 배후수요</span></h2>
+            <h3 class="carousel__headline"><span>첨단산업단지 계양AX파크</span><span>소비성 높은 젊은 배후수요</span></h3>
             <p class="carousel__desc">대규모 AI전환 첨단산업단지를 배후로 두어 왕성한 젊은 소비계층에 의한 안정된 높은 수요이 전망됩니다.</p>
           </div>
         </article>
@@ -331,14 +351,14 @@
               <span>PREMIUM</span>
               <strong>07</strong>
             </div>
-            <p class="carousel__lead">계약 시점부터, 투자 수익이 발생하는 이자 지원 혜택</p>
-            <h2 class="carousel__headline"><span>입주 시까지 혜택주는</span><span>계약금 이자 지원제</span></h2>
-            <p class="carousel__desc">계약과 동시에 계약금에 지원되는 이자 혜택으로 바로 실현되는 투자 수익으로 초기 부담이 크게 줄여듭니다.</p>
+            <p class="carousel__lead">상가 계약금</p>
+            <h3 class="carousel__headline"><span>계약금 이자 지원</span><span>대상과 지원 기간 확인</span></h3>
+            <p class="carousel__desc">이자 지원 적용 여부와 지급 조건은 분양 상담과 계약서에서 확인해 주세요.</p>
           </div>
         </article>
         <article class="carousel__slide">
           <div class="carousel__visual">
-            <img src="img/premium-08.jpg" alt="" loading="lazy">
+            <img src="img/premium-08.jpg" alt="상업시설 앞 공원과 보행 공간 이미지" loading="lazy">
           </div>
           <div class="carousel__content">
             <div class="carousel__label">
@@ -346,7 +366,7 @@
               <strong>08</strong>
             </div>
             <p class="carousel__lead">보행자 중심의 선형 공원과 함께, 유·초·중(예정)은 옆에</p>
-            <h2 class="carousel__headline"><span>스트릿트 상권 효과</span><span>생활과 소비를 잇는 중심 공간</span></h2>
+            <h3 class="carousel__headline"><span>보행로와 연결되는 상가</span><span>생활과 소비를 잇는 공간</span></h3>
             <p class="carousel__desc">걷고, 쉬면서 사람을 모으는 선형 공원의 집객 효과와 교육관련 특화된 업종까지 기대할 수 있는 밀착형 상권이 안정된 상권을 기대할 수 있습니다.</p>
           </div>
         </article>
@@ -387,5 +407,15 @@
       </div>
     </div>
   </footer>
+
+  <dialog class="visit-offer" id="visit-offer" aria-label="계양신도시 카이브 유보라 모델하우스 방문 혜택">
+    <img class="visit-offer__poster" src="img/퍕업창.png" width="356" height="600"
+      alt="잔여 세대 아파트·상업시설 선착순 분양. 모델하우스 방문 고객께 고급 와인, 신세계 상품권 1만 원, 생활용품을 드립니다.">
+    <form method="dialog" class="visit-offer__actions">
+      <button class="visit-offer__close" aria-label="POP UP 닫기" autofocus>
+        POP UP <span aria-hidden="true">×</span>
+      </button>
+    </form>
+  </dialog>
 </body>
 </html>
