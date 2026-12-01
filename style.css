@@ -476,6 +476,12 @@ html:has(.visit-offer[open]) {
   transition: transform 1.2s cubic-bezier(0.45, 0, 0.2, 1);
 }
 
+.carousel__visual img[src="img/feature-5.png"] {
+  object-fit: contain;
+  transform: none;
+  background-color: #181818;
+}
+
 .carousel__slide.is-active .carousel__visual img {
   transform: scale(1.04);
 }
@@ -780,6 +786,8 @@ html:has(.visit-offer[open]) {
 
 .unit-btn {
   position: relative;
+  display: inline-grid;
+  place-items: center;
   width: 30px;
   height: 30px;
   border-radius: 50%;
