@@ -27,16 +27,18 @@ function initSectionNavigation() {
     if (event.defaultPrevented || event.button !== 0 ||
         event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
 
-    const link = event.target.closest('a[href^="#"]');
+    const link = event.target.closest('a[data-section], a[href^="#"]');
     if (!link) return;
 
-    const section = document.getElementById(link.hash.slice(1));
+    const sectionId = link.dataset.section || link.hash.slice(1);
+    const section = document.getElementById(sectionId);
     if (!section) return;
 
     event.preventDefault();
     setMenuOpen(false);
-    if (window.location.hash !== link.hash) {
-      history.pushState(null, '', link.hash);
+    const hash = `#${sectionId}`;
+    if (window.location.hash !== hash) {
+      history.pushState(null, '', hash);
     }
     section.focus({ preventScroll: true });
     section.scrollIntoView({ block: 'start' });
@@ -291,11 +293,13 @@ function initLocationMapPreview() {
   map.querySelector('.location-shell__enlarge').addEventListener('click', () => openImagePreview(image));
 }
 
-document.getElementById('visit-offer').showModal();
 initSectionNavigation();
-initPerspective();
-initCarousel(document.querySelector('#Feature'));
-initUnitPlans();
-initSiteLayout();
-initLocationMapPreview();
-initCarousel(document.querySelector('#comercial'));
+if (document.getElementById('home-slides')) {
+  if (!window.location.hash) document.getElementById('visit-offer').showModal();
+  initPerspective();
+  initCarousel(document.querySelector('#Feature'));
+  initUnitPlans();
+  initSiteLayout();
+  initLocationMapPreview();
+  initCarousel(document.querySelector('#comercial'));
+}
