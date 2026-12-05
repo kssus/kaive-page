@@ -96,7 +96,10 @@ function initCarousel(carousel) {
     track.style.transform = `translateX(-${current * 100}%)`;
     const displayNumber = (current + total - 1) % total + 1;
     currentNumber.textContent = String(displayNumber).padStart(2, '0');
-    slides.forEach((slide, index) => slide.classList.toggle('is-active', index === current));
+    // Keep the original and its loop copy at the same scale during the track reset.
+    slides.forEach((slide, index) => {
+      slide.classList.toggle('is-active', (index - current) % total === 0);
+    });
   }
 
   function move(direction) {
@@ -199,7 +202,9 @@ function initUnitPlans() {
       offset = activeSlide.offsetLeft - slides[0].offsetLeft - sideSpace;
     }
     track.style.transform = `translateX(${-offset}px)`;
-    slides.forEach((slide, index) => slide.classList.toggle('active', index === activeIndex));
+    slides.forEach((slide, index) => {
+      slide.classList.toggle('active', (index - activeIndex) % originals.length === 0);
+    });
   }
 
   function move(direction) {
